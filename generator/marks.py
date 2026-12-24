@@ -20,11 +20,11 @@ def awesome_readme(a, b):
     <path d="M50 94 L62 106 L108 60" fill="none" stroke="{b}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>'''
 
 def webside(a, b):
-    # Three slabs stacked upward-right: immutable versions, the top one live.
-    return f'''<rect x="24" y="52" width="70" height="44" rx="9" fill="none" stroke="{a}" stroke-width="8"/>
-    <rect x="31" y="41" width="70" height="44" rx="9" fill="none" stroke="{a}" stroke-width="8" opacity="0.6"/>
-    <rect x="38" y="30" width="70" height="44" rx="9" fill="{b}"/>
-    <circle cx="104" cy="100" r="9" fill="{a}"/>'''
+    # Three isometric layers, the live one on top: versions you can point at.
+    return f'''<path d="M20 84 L64 62 L108 84 L64 106 Z" fill="none" stroke="{a}" stroke-width="7" opacity="0.45"/>
+    <path d="M20 66 L64 44 L108 66 L64 88 Z" fill="none" stroke="{a}" stroke-width="7" opacity="0.7"/>
+    <path d="M20 48 L64 26 L108 48 L64 70 Z" fill="{b}"/>'''
+
 
 def tracebook(a, b):
     # An open book whose spine is a rising streak.
@@ -35,13 +35,13 @@ def tracebook(a, b):
 
 def names(a, b):
     # A key whose bow is a network: access control, not a padlock sticker.
-    return f'''<circle cx="42" cy="64" r="17" fill="none" stroke="{a}" stroke-width="8"/>
-    <path d="M42 51 L56 64 M42 51 L28 64 M28 64 L56 64" stroke="{a}" stroke-width="5" opacity="0.55"/>
-    <circle cx="42" cy="51" r="5" fill="{b}"/>
-    <circle cx="28" cy="64" r="5" fill="{b}"/>
-    <circle cx="56" cy="64" r="5" fill="{b}"/>
-    <path d="M59 64 H108" stroke="{a}" stroke-width="9" stroke-linecap="round"/>
-    <path d="M90 64 V82 M101 64 V76" stroke="{a}" stroke-width="8" stroke-linecap="round"/>'''
+    return f'''<circle cx="40" cy="64" r="18" fill="none" stroke="{a}" stroke-width="8"/>
+    <circle cx="40" cy="46" r="6" fill="{b}"/>
+    <circle cx="24" cy="73" r="6" fill="{b}"/>
+    <circle cx="56" cy="73" r="6" fill="{b}"/>
+    <path d="M59 64 H110" stroke="{a}" stroke-width="9" stroke-linecap="round"/>
+    <path d="M92 64 V82 M103 64 V76" stroke="{a}" stroke-width="8" stroke-linecap="round"/>'''
+
 
 def alertjs(a, b):
     # A bell that carries an exclamation, not a stock notification glyph.

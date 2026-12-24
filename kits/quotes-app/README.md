@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A speech bubble in rose: text that is meant to be read out loud.
+Lettermark `QA`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Stacked panels in graphite: a workspace is a pile of surfaces.
+Lettermark `EO`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A calendar with one filled day: the report that arrives on time.
+Lettermark `DR`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

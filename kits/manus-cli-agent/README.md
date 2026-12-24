@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A prompt chevron and a cursor: the smallest possible interface for an agent.
+Lettermark `MC`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

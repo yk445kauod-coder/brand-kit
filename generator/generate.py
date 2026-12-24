@@ -7,6 +7,7 @@ what makes a set of repositories read as one studio rather than 40 logos.
 """
 import json, os, sys
 from glyphs import GLYPHS
+from marks import BESPOKE, IDEA, INITIALS
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'out'
 DATA = sys.argv[2] if len(sys.argv) > 2 else 'projects.json'
@@ -17,8 +18,21 @@ MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 def esc(text):
     return (str(text).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
 
+LETTERMARK = '''<text x="64" y="80" text-anchor="middle" font-family="{sans}" font-size="52" font-weight="800" letter-spacing="-2" fill="{accent}">{initials}</text>
+    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="{accent}" opacity="0.55"/>'''
+
+
+def mark_inner(p):
+    """Bespoke construction if the project has one, otherwise a lettermark."""
+    repo = p['repo']
+    if repo in BESPOKE:
+        return BESPOKE[repo](p['accent'], p['accent2'])
+    initials = INITIALS.get(repo) or p['name'][:2].upper()
+    return LETTERMARK.format(sans=SANS, accent=p['accent'], initials=initials)
+
+
 def mark_svg(p):
-    glyph = GLYPHS[p['glyph']](p['accent'], p['accent2'])
+    glyph = mark_inner(p)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="{esc(p['name'])}">
   <rect width="128" height="128" rx="26" fill="{p['ink']}"/>
   {glyph}
@@ -26,7 +40,7 @@ def mark_svg(p):
 '''
 
 def banner_svg(p):
-    glyph = GLYPHS[p['glyph']](p['accent'], p['accent2'])
+    glyph = mark_inner(p)
     chips = [c if c != 'NOASSERTION' else 'see LICENSE' for c in p['chips']]
     # Keep the wordmark inside 820 px whatever the name length.
     size = min(92, int(800 / max(1, len(p['name'])) / 0.72))
@@ -62,7 +76,7 @@ def banner_svg(p):
 '''
 
 def demo_svg(p):
-    glyph = GLYPHS[p['glyph']](p['accent'], p['accent2'])
+    glyph = mark_inner(p)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="{esc(p['name'])} animated brand preview">
   <rect width="640" height="360" rx="20" fill="{p['ink']}"/>
   <g opacity="0.12" stroke="{p['accent']}" stroke-width="1">
@@ -90,6 +104,13 @@ def demo_svg(p):
 '''
 
 def readme(p):
+    if p['repo'] in BESPOKE:
+        mark_note = f"Bespoke construction, drawn for this project only: {IDEA.get(p['repo'], p['idea'])}"
+    else:
+        mark_note = ("Lettermark `" + INITIALS.get(p['repo'], p['name'][:2].upper()) + "`. "
+                     "A typographic placeholder - this project has no bespoke"
+                     " construction yet, and the mark says so instead of"
+                     " borrowing another project's icon.")
     return f'''# {p['name']} brand kit
 
 Same system as the rest of the studio: one accent, a 128 px mark, a 1280x640
@@ -115,7 +136,7 @@ it is the identity layer.
 
 ## Mark
 
-{p['idea']}
+{mark_note}
 
 ## Rules
 

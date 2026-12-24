@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A padlock in cyan: the gate before a demo becomes a product.
+Lettermark `PR`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

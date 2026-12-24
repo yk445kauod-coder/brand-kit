@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Four rising bars crossed by one line that keeps going past the last bar: the run outlives the sample.
+Lettermark `OL`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

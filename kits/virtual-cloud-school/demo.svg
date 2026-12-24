@@ -5,9 +5,8 @@
   </g>
   <g transform="translate(48 112) scale(1.05)">
     <g>
-      <path d="M24 34 L48 24 L80 36 L104 26 V94 L80 104 L48 92 L24 102 Z" fill="none" stroke="#6366f1" stroke-width="10" stroke-linejoin="round"/>
-    <path d="M48 24 V92 M80 36 V104" stroke="#6366f1" stroke-width="6" opacity="0.6"/>
-    <circle cx="64" cy="64" r="7" fill="#a5b4fc"/>
+      <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#6366f1">VS</text>
+    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#6366f1" opacity="0.55"/>
       <animateTransform attributeName="transform" type="translate" values="0 8; 0 0; 0 0; 0 8" dur="4s" repeatCount="indefinite" keyTimes="0;0.15;0.85;1" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.2 0.8 0.2 1"/>
     </g>
   </g>

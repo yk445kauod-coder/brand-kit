@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The orbit family, lighter: the same system seen from the interface.
+Lettermark `LU`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

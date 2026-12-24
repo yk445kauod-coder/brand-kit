@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Nodes and edges in amber: automation drawn instead of scripted.
+Lettermark `AB`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

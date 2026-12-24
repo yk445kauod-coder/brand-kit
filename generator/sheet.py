@@ -1,6 +1,6 @@
 import json, os, sys
 sys.path.insert(0, '/tmp/brandgen')
-from glyphs import GLYPHS
+from generate import mark_inner
 
 projects = json.load(open('/tmp/brandgen/projects.json'))
 cols, cell, pad, top = 6, 190, 24, 150
@@ -15,7 +15,7 @@ for index, p in enumerate(projects):
     col, row = index % cols, index // cols
     x = pad + col * cell
     y = top + row * cell
-    glyph = GLYPHS[p['glyph']](p['accent'], p['accent2'])
+    glyph = mark_inner(p)
     parts.append(f'  <g transform="translate({x + 31} {y + 6}) scale(0.95)">')
     parts.append(f'    <rect width="128" height="128" rx="26" fill="{p["ink"]}"/>')
     parts.append('    ' + glyph.replace('\n', '\n    '))

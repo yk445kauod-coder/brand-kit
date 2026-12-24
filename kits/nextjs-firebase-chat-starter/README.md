@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Bubble in amber: the same conversation, ready to be forked.
+Lettermark `CS`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

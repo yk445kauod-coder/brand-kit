@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The chat family in violet: a conversation that remembers.
+Lettermark `YA`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

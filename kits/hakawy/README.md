@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-An open book with a warm dot: a story you can hear.
+Lettermark `HK`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

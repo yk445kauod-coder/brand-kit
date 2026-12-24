@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A folded map with one point: a campus is a place before it is a database.
+Lettermark `VS`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

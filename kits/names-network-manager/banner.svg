@@ -11,14 +11,13 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <g stroke="#38bdf8" stroke-width="7" stroke-linecap="round">
-      <path d="M34 92 L64 40"/>
-      <path d="M64 40 L96 78"/>
-      <path d="M34 92 L96 78"/>
-    </g>
-    <circle cx="34" cy="92" r="10" fill="#7dd3fc"/>
-    <circle cx="64" cy="40" r="12" fill="#38bdf8"/>
-    <circle cx="96" cy="78" r="9" fill="#7dd3fc"/>
+    <circle cx="42" cy="64" r="17" fill="none" stroke="#38bdf8" stroke-width="8"/>
+    <path d="M42 51 L56 64 M42 51 L28 64 M28 64 L56 64" stroke="#38bdf8" stroke-width="5" opacity="0.55"/>
+    <circle cx="42" cy="51" r="5" fill="#7dd3fc"/>
+    <circle cx="28" cy="64" r="5" fill="#7dd3fc"/>
+    <circle cx="56" cy="64" r="5" fill="#7dd3fc"/>
+    <path d="M59 64 H108" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+    <path d="M90 64 V82 M101 64 V76" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">NAMES</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#38bdf8">LAN access without touching devices</text>

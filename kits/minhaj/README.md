@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-The book family again, in a teacher green: the same object, a different reader.
+Lettermark `MH`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

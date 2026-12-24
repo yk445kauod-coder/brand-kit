@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Three nodes and three links: a network where every edge is a policy.
+Bespoke construction, drawn for this project only: A key whose bow is a network of three nodes: access control, drawn instead of stickered.
 
 ## Rules
 

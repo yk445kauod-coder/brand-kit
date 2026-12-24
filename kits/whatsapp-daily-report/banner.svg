@@ -11,10 +11,8 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <rect x="24" y="30" width="80" height="70" rx="8" fill="none" stroke="#25d366" stroke-width="10"/>
-    <path d="M24 50 H104" stroke="#25d366" stroke-width="6"/>
-    <path d="M44 22 V36 M84 22 V36" stroke="#25d366" stroke-width="7" stroke-linecap="round"/>
-    <rect x="72" y="64" width="18" height="18" rx="4" fill="#86efac"/>
+    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#25d366">DR</text>
+    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#25d366" opacity="0.55"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">Daily Report</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#25d366">a daily report over WhatsApp</text>

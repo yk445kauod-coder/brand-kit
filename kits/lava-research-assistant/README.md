@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-An orbit with a single body: one question, many papers circling it.
+Bespoke construction, drawn for this project only: A flame under a lens: combustion research, not a fire icon.
 
 ## Rules
 

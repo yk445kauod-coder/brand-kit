@@ -5,7 +5,8 @@
 # brand kit
 
 **One system, 47 projects.** A 128 px mark, a 1280x640 banner and a short
-animated preview for every repository on the account.
+animated preview for every repository on the account - ten bespoke marks,
+thirty-seven honest lettermarks, no shared icons.
 
 </div>
 
@@ -28,25 +29,38 @@ accent colour, glyph and words.
 No shadows, no bevels, no glow, no stock illustration. If a mark needs a
 gradient to read, it is the wrong mark.
 
-## Why the marks look related but not identical
+## Status: ten bespoke marks, thirty-seven lettermarks
 
-Each glyph is built from the same vocabulary - rect, line, circle, arc - and
-chosen for what the project actually does:
+The first version of this kit reused twenty-two glyphs across forty-seven
+projects - one icon served six repositories. That is an icon set, not an
+identity, and it was the wrong answer. This version is honest about where each
+mark stands.
 
-| Glyph | Used for | Idea |
-|---|---|---|
-| bars | overload | load that outlives the sample |
-| brackets | cortex, htmly | a language, a tag |
-| grid | gasbase, wowdgits, yui | a sheet, a kit |
-| lines | awesome-readme, mark | a document, verified |
-| stack | webside, enterprise-os, egytronic-* | versions, pages |
-| nodes | names, autotronic, automax | a network, a flow |
-| book | tracebook, hakawy, minhaj | something read |
-| cart | egytronic-pos, panda-wok | commerce |
-| board | smart-board.io, DDS | a surface someone writes on |
-| orbit | orbital-space-lab, lava | research around one question |
-| terminal | manus, portfolio, kali | the smallest interface |
-| pixel | pixellab, aila | art at favicon resolution |
+**Bespoke constructions** - drawn once, for one project, from what it does:
+
+| Project | Construction |
+|---|---|
+| gasbase | database cylinder whose front face is a Drive triangle |
+| awesome-readme | page with a folded corner and a check breaking out of the frame |
+| webside | three slabs stacked upward, the top one filled |
+| tracebook | open book whose spine is a rising streak |
+| names-network-manager | key whose bow is a network of three nodes |
+| alertjs | bell carrying an exclamation instead of a dot |
+| smart-board.io | board with one live stroke ending in an agent cursor |
+| lava-research-assistant | flame under a lens |
+| egytronic-pos | basket built from a barcode |
+| skillstopia | three cards fanned into a path, the last one checked |
+| cortex | the existing mark, unchanged, with banner and preview built around it |
+| overload-js | bars that outlive the sample (shipped earlier, kept) |
+
+**Lettermarks** - the other thirty-five projects carry their own initials in the
+same tile. A lettermark is a real identity type, but here it is a placeholder:
+the project's `brand/README.md` says so in one sentence, and no two projects
+share one. They exist so that no repository wears another repository's icon
+while it waits for a construction of its own.
+
+Next: replace lettermarks with constructions, in batches, starting with the
+projects that are actually read.
 
 ## What is in `kits/`
 

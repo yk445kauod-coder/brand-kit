@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-A pen nib and a dot: the tool and the mark it leaves.
+Lettermark `OD`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

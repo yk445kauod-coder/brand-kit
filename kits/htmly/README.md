@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Brackets around a dot: a tag, and the thing it wraps.
+Lettermark `HT`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
 
 ## Rules
 

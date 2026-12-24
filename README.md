@@ -62,6 +62,30 @@ while it waits for a construction of its own.
 Next: replace lettermarks with constructions, in batches, starting with the
 projects that are actually read.
 
+## Where this kit was removed again
+
+Nine repositories already carried their own identity, and the first pass wrote
+over or duplicated it. Those kits were reverted; the projects keep their own
+marks:
+
+| Repository | What it already had |
+|---|---|
+| gasbase | `site/brand/` - logo, mark in nine sizes, og image, zip |
+| webside | `public/icons/` - icon.svg, 192/512, maskable |
+| tracebook | `web/public/brand/` - book-mark.svg, logo.png |
+| smart-board.io | `brand-assets/logo/` plus the Tauri icon set |
+| htmly | `logo.svg` |
+| lava-research-assistant | `web/public/logo*.png` |
+| wowdgits | `public/icon.svg` |
+| egytronic-platform | `public/assets/img/brand-mark.png` |
+| names-network-manager | reverted at the owner's request |
+
+The rule that came out of it: before drawing anything, look for an existing
+logo in `brand/`, `assets/`, `public/` and `site/`. If there is one, the job is
+to build around it, not to replace it.
+
+Thirty-six repositories carry this kit today.
+
 ## What is in `kits/`
 
 One folder per repository, each with `logo-mark.svg`, `banner.svg`,

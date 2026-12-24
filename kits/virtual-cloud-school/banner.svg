@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Cloud School - a bilingual school platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#151c26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g opacity="0.13" stroke="#6366f1" stroke-width="1">
+    <path d="M0 160 H1280 M0 320 H1280 M0 480 H1280"/>
+    <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
+  </g>
+  <g transform="translate(88 128) scale(2.5)">
+    <path d="M24 34 L48 24 L80 36 L104 26 V94 L80 104 L48 92 L24 102 Z" fill="none" stroke="#6366f1" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M48 24 V92 M80 36 V104" stroke="#6366f1" stroke-width="6" opacity="0.6"/>
+    <circle cx="64" cy="64" r="7" fill="#a5b4fc"/>
+  </g>
+  <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">Cloud School</text>
+  <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#6366f1">a bilingual school platform</text>
+  <text x="436" y="408" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">Management and learning in one place.</text>
+  <text x="436" y="442" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">Arabic and English, RTL first.</text>
+  <rect x="364" y="470" width="127.0" height="38" rx="19" fill="none" stroke="#6366f1" stroke-opacity="0.45"/>
+  <text x="380" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#6366f1">TypeScript</text>
+  <rect x="505.0" y="470" width="137.5" height="38" rx="19" fill="none" stroke="#6366f1" stroke-opacity="0.45"/>
+  <text x="521.0" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#6366f1">see LICENSE</text>
+  <rect x="656.5" y="470" width="116.5" height="38" rx="19" fill="none" stroke="#6366f1" stroke-opacity="0.45"/>
+  <text x="672.5" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#6366f1">bilingual</text>
+  <text x="88" y="588" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#64748b">github.com/yk445kauod-coder/virtual-cloud-school</text>
+</svg>

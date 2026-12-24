@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Claw Desktop">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <rect x="22" y="30" width="84" height="68" rx="10" fill="none" stroke="#22d3ee" stroke-width="10"/>
+    <path d="M38 54 L52 66 L38 78" fill="none" stroke="#a5f3fc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 80 H88" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+</svg>

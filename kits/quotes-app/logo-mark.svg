@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="quotes app">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <path d="M24 44 C24 34 32 26 42 26 H86 C96 26 104 34 104 44 V72 C104 82 96 90 86 90 H58 L36 106 V90 C28 88 24 82 24 74 Z"
+      fill="none" stroke="#f472b6" stroke-width="10" stroke-linejoin="round"/>
+    <g fill="#f9a8d4"><circle cx="48" cy="58" r="5"/><circle cx="64" cy="58" r="5"/><circle cx="80" cy="58" r="5"/></g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="quotes app - a quotes browser">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#151c26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g opacity="0.13" stroke="#f472b6" stroke-width="1">
+    <path d="M0 160 H1280 M0 320 H1280 M0 480 H1280"/>
+    <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
+  </g>
+  <g transform="translate(88 128) scale(2.5)">
+    <path d="M24 44 C24 34 32 26 42 26 H86 C96 26 104 34 104 44 V72 C104 82 96 90 86 90 H58 L36 106 V90 C28 88 24 82 24 74 Z"
+      fill="none" stroke="#f472b6" stroke-width="10" stroke-linejoin="round"/>
+    <g fill="#f9a8d4"><circle cx="48" cy="58" r="5"/><circle cx="64" cy="58" r="5"/><circle cx="80" cy="58" r="5"/></g>
+  </g>
+  <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">quotes app</text>
+  <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#f472b6">a quotes browser</text>
+  <text x="436" y="408" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">Built on the Google AI Studio starter.</text>
+  <text x="436" y="442" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" fill="#94a3b8">One job: find a line worth keeping.</text>
+  <rect x="364" y="470" width="127.0" height="38" rx="19" fill="none" stroke="#f472b6" stroke-opacity="0.45"/>
+  <text x="380" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#f472b6">TypeScript</text>
+  <rect x="505.0" y="470" width="53.5" height="38" rx="19" fill="none" stroke="#f472b6" stroke-opacity="0.45"/>
+  <text x="521.0" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#f472b6">MIT</text>
+  <rect x="572.5" y="470" width="137.5" height="38" rx="19" fill="none" stroke="#f472b6" stroke-opacity="0.45"/>
+  <text x="588.5" y="495" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#f472b6">open source</text>
+  <text x="88" y="588" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#64748b">github.com/yk445kauod-coder/quotes-app</text>
+</svg>

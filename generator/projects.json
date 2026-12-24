@@ -1,0 +1,848 @@
+[
+  {
+    "repo": "overload-js",
+    "name": "overload",
+    "accent": "#f97316",
+    "accent2": "#fdba74",
+    "glyph": "bars",
+    "tagline": "load \u00b7 browser \u00b7 agent \u00b7 scan",
+    "line1": "Thousands of clients from one machine.",
+    "line2": "A security baseline that asks permission first.",
+    "idea": "Four rising bars crossed by one line that keeps going past the last bar: the run outlives the sample.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "NOASSERTION",
+      "open source"
+    ]
+  },
+  {
+    "repo": "cortex",
+    "name": "cortex",
+    "accent": "#EDECEA",
+    "accent2": "#8FA8FF",
+    "glyph": "brackets",
+    "tagline": "a language that verifies before it runs",
+    "line1": "Bytecode VM, verifier, tracing GC, LSP and DAP.",
+    "line2": "Arabic and English diagnostics in one toolchain.",
+    "idea": "The existing Cortex mark is kept untouched; this kit only adds a banner and a preview around it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "Rust",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "gasbase",
+    "name": "gasbase",
+    "accent": "#22c55e",
+    "accent2": "#86efac",
+    "glyph": "grid",
+    "tagline": "a backend in your own Drive",
+    "line1": "Tables, auth, row-level security and REST.",
+    "line2": "No server to rent, no database to babysit.",
+    "idea": "Four tiles of a sheet: three outline cells and one filled, the row you can actually control.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "awesome-readme",
+    "name": "Awesome README",
+    "accent": "#6366f1",
+    "accent2": "#a5b4fc",
+    "glyph": "lines",
+    "tagline": "READMEs your agent can trust",
+    "line1": "Scan, write, verify and score documentation.",
+    "line2": "Then check the claims against the code.",
+    "idea": "Three text lines and a check mark: the document and the verification of it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "webside",
+    "name": "webside",
+    "accent": "#14b8a6",
+    "accent2": "#5eead4",
+    "glyph": "stack",
+    "tagline": "a site builder with versions",
+    "line1": "Block editor, immutable site versions.",
+    "line2": "An owner review panel before anything ships.",
+    "idea": "Stacked layers with one live dot: drafts under a published version.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "tracebook",
+    "name": "TraceBook",
+    "accent": "#f59e0b",
+    "accent2": "#fcd34d",
+    "glyph": "book",
+    "tagline": "reading streaks that forgive",
+    "line1": "An offline-first PWA reading tracker.",
+    "line2": "Planned rest days do not break the streak.",
+    "idea": "An open book with one accent dot: the habit, not the guilt.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "offline first"
+    ]
+  },
+  {
+    "repo": "names-network-manager",
+    "name": "NAMES",
+    "accent": "#38bdf8",
+    "accent2": "#7dd3fc",
+    "glyph": "nodes",
+    "tagline": "LAN access without touching devices",
+    "line1": "Quotas, access and a web console in Go.",
+    "line2": "Nothing installed on the machines it manages.",
+    "idea": "Three nodes and three links: a network where every edge is a policy.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "Go",
+      "GPL-3.0",
+      "client work"
+    ]
+  },
+  {
+    "repo": "alertjs",
+    "name": "AlertJS",
+    "accent": "#ef4444",
+    "accent2": "#fca5a5",
+    "glyph": "bell",
+    "tagline": "dialogs and toasts, no dependencies",
+    "line1": "Arabic-first docs, animated presets.",
+    "line2": "One file, no build step.",
+    "idea": "A bell reduced to two curves and a clapper: a notification you can draw with three paths.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "mark-framework",
+    "name": "Mark",
+    "accent": "#a855f7",
+    "accent2": "#d8b4fe",
+    "glyph": "lines",
+    "tagline": "markdown in, React app out",
+    "line1": "A declarative spec compiled to a working UI.",
+    "line2": "Experimental, and labelled as such.",
+    "idea": "The same three lines as the README family, checked: text that becomes a product.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "experimental"
+    ]
+  },
+  {
+    "repo": "skillstopia",
+    "name": "Skillstopia",
+    "accent": "#ec4899",
+    "accent2": "#f9a8d4",
+    "glyph": "stack",
+    "tagline": "skills, paths and graded exams",
+    "line1": "Bilingual skills library with assessments.",
+    "line2": "Grading happens on the server.",
+    "idea": "Layered cards: a path is a stack of skills you complete in order.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "bilingual"
+    ]
+  },
+  {
+    "repo": "flag-agent",
+    "name": "Flag",
+    "accent": "#fb923c",
+    "accent2": "#fdba74",
+    "glyph": "flag",
+    "tagline": "an agent harness written in Cortex",
+    "line1": "Local tool-calling agent, no framework.",
+    "line2": "Built on the Cortex toolchain.",
+    "idea": "A flag on a pole: the thing you plant when the agent finishes the job.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "Shell",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "cortex-mission-control",
+    "name": "HELIOS",
+    "accent": "#facc15",
+    "accent2": "#fde68a",
+    "glyph": "sun",
+    "tagline": "HELIOS: mission control in Cortex",
+    "line1": "A local-first mission-control simulator.",
+    "line2": "The first complete app built with Cortex.",
+    "idea": "A sun with eight rays: telemetry that arrives from everywhere at once.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "docs",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "orbital-space-lab",
+    "name": "IGNIS",
+    "accent": "#f97316",
+    "accent2": "#fdba74",
+    "glyph": "orbit",
+    "tagline": "IGNIS: fire safety in microgravity",
+    "line1": "A mission-control dashboard for combustion research.",
+    "line2": "Built for NASA Space Apps.",
+    "idea": "A body and its orbit: microgravity is a system, not a scene.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "NASA Space Apps"
+    ]
+  },
+  {
+    "repo": "smart-board.io",
+    "name": "SmartBoard",
+    "accent": "#22d3ee",
+    "accent2": "#a5f3fc",
+    "glyph": "board",
+    "tagline": "a classroom board an agent can draw on",
+    "line1": "Arabic-first, teacher stays in control.",
+    "line2": "The agent writes and draws, the teacher decides.",
+    "idea": "A board with one live stroke: the surface and the hand that moves on it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "egytronic-pos",
+    "name": "Egytronic POS",
+    "accent": "#10b981",
+    "accent2": "#6ee7b7",
+    "glyph": "cart",
+    "tagline": "a POS that works offline",
+    "line1": "Bilingual Arabic and English point of sale.",
+    "line2": "Built for small shops, not for demos.",
+    "idea": "A cart reduced to a path and two wheels: retail in three primitives.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "egytronic-pos-cloud",
+    "name": "Egytronic Cloud",
+    "accent": "#34d399",
+    "accent2": "#a7f3d0",
+    "glyph": "cart",
+    "tagline": "multi-tenant POS in the cloud",
+    "line1": "Atomic checkout and realtime stock.",
+    "line2": "Arabic and English, RTL first.",
+    "idea": "The same cart as the desktop POS, in a lighter accent: same family, different deployment.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "bilingual"
+    ]
+  },
+  {
+    "repo": "hakawy",
+    "name": "hakawy",
+    "accent": "#f43f5e",
+    "accent2": "#fda4af",
+    "glyph": "book",
+    "tagline": "Egyptian folktales, read aloud",
+    "line1": "Story collections with narration.",
+    "line2": "A reading app, not a feed.",
+    "idea": "An open book with a warm dot: a story you can hear.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "minhaj",
+    "name": "minhaj",
+    "accent": "#84cc16",
+    "accent2": "#bef264",
+    "glyph": "book",
+    "tagline": "a teacher studio for lessons",
+    "line1": "Exams, booklets and lesson prep.",
+    "line2": "From one lesson to a full pack.",
+    "idea": "The book family again, in a teacher green: the same object, a different reader.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "NOASSERTION",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "wowdgits",
+    "name": "wowdgits",
+    "accent": "#d946ef",
+    "accent2": "#f0abfc",
+    "glyph": "grid",
+    "tagline": "widgets you can copy or embed",
+    "line1": "206 widgets, 225 design systems.",
+    "line2": "63 landing pages, no build step.",
+    "idea": "Four tiles where one is filled: a kit is a grid of choices, not a pile of files.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "no build step"
+    ]
+  },
+  {
+    "repo": "open-design",
+    "name": "open design",
+    "accent": "#0ea5e9",
+    "accent2": "#7dd3fc",
+    "glyph": "pen",
+    "tagline": "an open design tool",
+    "line1": "Canvas editing with AI image generation.",
+    "line2": "Free, in the browser.",
+    "idea": "A pen nib and a dot: the tool and the mark it leaves.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "pixellab-web",
+    "name": "pixellab web",
+    "accent": "#a3e635",
+    "accent2": "#d9f99d",
+    "glyph": "pixel",
+    "tagline": "a browser pixel-art editor",
+    "line1": "Layers, frames and palette control.",
+    "line2": "Inspired by Pixellab Plus.",
+    "idea": "Four pixels where one is solid: art at the resolution of a favicon.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "aila-pixel-gui",
+    "name": "A.I.L.A.",
+    "accent": "#22d3ee",
+    "accent2": "#a5f3fc",
+    "glyph": "pixel",
+    "tagline": "a 16-bit face for an AI assistant",
+    "line1": "A pixel-art interface, not a chat box.",
+    "line2": "Built for A.I.L.A.",
+    "idea": "The pixel family in cyan: the same grid, read as a game rather than a tool.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "arsto",
+    "name": "arsto",
+    "accent": "#8b5cf6",
+    "accent2": "#c4b5fd",
+    "glyph": "spark",
+    "tagline": "from an idea to a working agent",
+    "line1": "Scaffold, wire and run an agent.",
+    "line2": "The shortest path, on purpose.",
+    "idea": "A four-point spark: the idea before the scaffolding.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "manus-cli-agent",
+    "name": "Manus CLI",
+    "accent": "#38bdf8",
+    "accent2": "#7dd3fc",
+    "glyph": "terminal",
+    "tagline": "a CLI agent with real skills",
+    "line1": "MCP tools and a SKILL.md system.",
+    "line2": "Runs in the terminal you already use.",
+    "idea": "A prompt chevron and a cursor: the smallest possible interface for an agent.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "Python",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "yousef-portfolio",
+    "name": "Yousef",
+    "accent": "#e2e8f0",
+    "accent2": "#94a3b8",
+    "glyph": "terminal",
+    "tagline": "a portfolio that runs in a terminal",
+    "line1": "Single page, Three.js visuals.",
+    "line2": "No template, no page builder.",
+    "idea": "The terminal family in graphite: a person, presented as a prompt.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "kali-desktop-simulator",
+    "name": "Kali Desktop",
+    "accent": "#3b82f6",
+    "accent2": "#93c5fd",
+    "glyph": "terminal",
+    "tagline": "a Kali desktop in the browser",
+    "line1": "React and Vite simulation of the desktop.",
+    "line2": "A teaching surface, not a tool.",
+    "idea": "Terminal in blue: the same window, a different operating system inside it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "autotronic-builder",
+    "name": "Autotronic",
+    "accent": "#f59e0b",
+    "accent2": "#fcd34d",
+    "glyph": "nodes",
+    "tagline": "visual automation, real backend",
+    "line1": "Express and WebSocket under a builder UI.",
+    "line2": "Drag nodes, run them for real.",
+    "idea": "Nodes and edges in amber: automation drawn instead of scripted.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "automax-workflow",
+    "name": "Autmax Flow",
+    "accent": "#0ea5e9",
+    "accent2": "#7dd3fc",
+    "glyph": "nodes",
+    "tagline": "a workflow system for Autmax",
+    "line1": "Single-page app for automation runs.",
+    "line2": "Built for one operator.",
+    "idea": "The node family in sky: a flow you can watch execute.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "enterprise-os",
+    "name": "Enterprise OS",
+    "accent": "#64748b",
+    "accent2": "#cbd5e1",
+    "glyph": "stack",
+    "tagline": "a collaborative workspace prototype",
+    "line1": "Plain HTML, one page, no framework.",
+    "line2": "A prototype, labelled as one.",
+    "idea": "Stacked panels in graphite: a workspace is a pile of surfaces.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "htmly",
+    "name": "htmly",
+    "accent": "#f97316",
+    "accent2": "#fdba74",
+    "glyph": "brackets",
+    "tagline": "custom elements with a playground",
+    "line1": "Htm-Y.js: experimental element library.",
+    "line2": "Try it in the live playground.",
+    "idea": "Brackets around a dot: a tag, and the thing it wraps.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "experimental"
+    ]
+  },
+  {
+    "repo": "yui-library",
+    "name": "YUI Kit",
+    "accent": "#14b8a6",
+    "accent2": "#5eead4",
+    "glyph": "grid",
+    "tagline": "a small React UI kit",
+    "line1": "Container, Card and Button.",
+    "line2": "Early stage, said out loud.",
+    "idea": "Three tiles and one filled: a kit with a small, honest surface.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "experimental"
+    ]
+  },
+  {
+    "repo": "quotes-app",
+    "name": "quotes app",
+    "accent": "#f472b6",
+    "accent2": "#f9a8d4",
+    "glyph": "chat",
+    "tagline": "a quotes browser",
+    "line1": "Built on the Google AI Studio starter.",
+    "line2": "One job: find a line worth keeping.",
+    "idea": "A speech bubble in rose: text that is meant to be read out loud.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "yai-assistant",
+    "name": "yai assistant",
+    "accent": "#8b5cf6",
+    "accent2": "#c4b5fd",
+    "glyph": "chat",
+    "tagline": "an assistant with memory",
+    "line1": "Long and short term memory, web search.",
+    "line2": "React and Gemini, mobile first.",
+    "idea": "The chat family in violet: a conversation that remembers.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "whatsapp-daily-report",
+    "name": "Daily Report",
+    "accent": "#25d366",
+    "accent2": "#86efac",
+    "glyph": "calendar",
+    "tagline": "a daily report over WhatsApp",
+    "line1": "Connect once, get a summary every day.",
+    "line2": "Egyptian Arabic, RTL.",
+    "idea": "A calendar with one filled day: the report that arrives on time.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "nextjs-firebase-chat-starter",
+    "name": "Chat Starter",
+    "accent": "#fbbf24",
+    "accent2": "#fde68a",
+    "glyph": "chat",
+    "tagline": "a chat starter on Next and Firebase",
+    "line1": "Chat component and a small anime API.",
+    "line2": "A scaffold, not a product.",
+    "idea": "Bubble in amber: the same conversation, ready to be forked.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "virtual-cloud-school",
+    "name": "Cloud School",
+    "accent": "#6366f1",
+    "accent2": "#a5b4fc",
+    "glyph": "map",
+    "tagline": "a bilingual school platform",
+    "line1": "Management and learning in one place.",
+    "line2": "Arabic and English, RTL first.",
+    "idea": "A folded map with one point: a campus is a place before it is a database.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "NOASSERTION",
+      "bilingual"
+    ]
+  },
+  {
+    "repo": "panda-wok",
+    "name": "Panda Wok",
+    "accent": "#ef4444",
+    "accent2": "#fca5a5",
+    "glyph": "cart",
+    "tagline": "a cloud kitchen platform",
+    "line1": "Ordering, kitchen ops and CRM.",
+    "line2": "Built for one kitchen in Alexandria.",
+    "idea": "The cart family in chilli red: commerce with a kitchen behind it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "DDS",
+    "name": "DDS",
+    "accent": "#06b6d4",
+    "accent2": "#67e8f9",
+    "glyph": "board",
+    "tagline": "dynamic digital signage",
+    "line1": "Screens, playlists and scheduling.",
+    "line2": "Bilingual, built for real venues.",
+    "idea": "A screen on a stand: the board family, pointed at a wall.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "bilingual"
+    ]
+  },
+  {
+    "repo": "monarch-docs-engine",
+    "name": "Monarch",
+    "accent": "#b45309",
+    "accent2": "#fcd34d",
+    "glyph": "receipt",
+    "tagline": "documents from text or voice",
+    "line1": "Quotes, invoices and decks.",
+    "line2": "Arabic-first, generated on demand.",
+    "idea": "A receipt with three lines: a document is a shape before it is a template.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "Arabic first"
+    ]
+  },
+  {
+    "repo": "lava-research-assistant",
+    "name": "LAVA",
+    "accent": "#f97316",
+    "accent2": "#fdba74",
+    "glyph": "orbit",
+    "tagline": "a research assistant that cites",
+    "line1": "Grounded in microgravity fire-safety papers.",
+    "line2": "Answers with sources, not vibes.",
+    "idea": "An orbit with a single body: one question, many papers circling it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "Apache-2.0",
+      "NASA Space Apps"
+    ]
+  },
+  {
+    "repo": "lava-web-app",
+    "name": "LAVA UI",
+    "accent": "#fb923c",
+    "accent2": "#fdba74",
+    "glyph": "orbit",
+    "tagline": "the LAVA research UI",
+    "line1": "Search, read and compare sources.",
+    "line2": "The front end of the LAVA assistant.",
+    "idea": "The orbit family, lighter: the same system seen from the interface.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "Apache-2.0",
+      "open source"
+    ]
+  },
+  {
+    "repo": "egytronic-website",
+    "name": "egytronic website",
+    "accent": "#2563eb",
+    "accent2": "#93c5fd",
+    "glyph": "stack",
+    "tagline": "the Egytronic company site",
+    "line1": "Static HTML, CSS and JavaScript.",
+    "line2": "No build tools, on purpose.",
+    "idea": "Stacked panels in blue: a company site is a set of pages that agree.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "HTML",
+      "MIT",
+      "no build step"
+    ]
+  },
+  {
+    "repo": "egytronic-platform",
+    "name": "egytronic platform",
+    "accent": "#1d4ed8",
+    "accent2": "#93c5fd",
+    "glyph": "stack",
+    "tagline": "studio site and operations backend",
+    "line1": "Static React on Cloudflare Pages.",
+    "line2": "A Worker handles the rest.",
+    "idea": "The stack family, deeper blue: the same site with an engine behind it.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "JavaScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "egytronic-claw-desktop",
+    "name": "Claw Desktop",
+    "accent": "#22d3ee",
+    "accent2": "#a5f3fc",
+    "glyph": "terminal",
+    "tagline": "desktop automation for old PCs",
+    "line1": "Python, tuned for low-spec Windows 7.",
+    "line2": "Automation where the hardware is old.",
+    "idea": "Terminal in cyan: a window that still runs on a machine from 2009.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "Python",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "the-machine-ai-agent",
+    "name": "The Machine",
+    "accent": "#94a3b8",
+    "accent2": "#cbd5e1",
+    "glyph": "spark",
+    "tagline": "a desktop UI for an agent",
+    "line1": "React and Vite, runs locally.",
+    "line2": "The interface, not the model.",
+    "idea": "A spark in graphite: the moment an agent starts working.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "webside-templates",
+    "name": "WebSide Kit",
+    "accent": "#14b8a6",
+    "accent2": "#5eead4",
+    "glyph": "stack",
+    "tagline": "white-label site templates",
+    "line1": "Dynamic app templates, no secrets.",
+    "line2": "The starting point for WebSide sites.",
+    "idea": "The stack family again: the layer a site starts from.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "TypeScript",
+      "MIT",
+      "open source"
+    ]
+  },
+  {
+    "repo": "smartboard-production-ready",
+    "name": "Prod-Ready",
+    "accent": "#22d3ee",
+    "accent2": "#a5f3fc",
+    "glyph": "lock",
+    "tagline": "a production-readiness skill",
+    "line1": "A checklist an agent can run.",
+    "line2": "Built for SmartBoard AI.",
+    "idea": "A padlock in cyan: the gate before a demo becomes a product.",
+    "ink": "#0b0f14",
+    "surface": "#151c26",
+    "chips": [
+      "docs",
+      "MIT",
+      "open source"
+    ]
+  }
+]

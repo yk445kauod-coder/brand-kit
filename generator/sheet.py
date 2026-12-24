@@ -1,8 +1,8 @@
 import json, os, sys
 sys.path.insert(0, '/tmp/brandgen')
-from generate import mark_inner
+from generate import EXCLUDED, mark_inner
 
-projects = json.load(open('/tmp/brandgen/projects.json'))
+projects = [p for p in json.load(open('/tmp/brandgen/projects.json')) if p['repo'] not in EXCLUDED]
 cols, cell, pad, top = 6, 190, 24, 150
 rows = (len(projects) + cols - 1) // cols
 width = pad * 2 + cols * cell

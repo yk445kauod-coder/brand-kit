@@ -5,8 +5,11 @@
   </g>
   <g transform="translate(48 112) scale(1.05)">
     <g>
-      <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#06b6d4">DD</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#06b6d4" opacity="0.55"/>
+      <rect x="14" y="38" width="62" height="46" rx="7" fill="none" stroke="#06b6d4" stroke-width="7"/>
+    <path d="M26 96 H64" stroke="#06b6d4" stroke-width="7" stroke-linecap="round"/>
+    <rect x="24" y="50" width="26" height="8" rx="4" fill="#67e8f9"/>
+    <path d="M86 44 A22 22 0 0 1 86 78" fill="none" stroke="#06b6d4" stroke-width="7" stroke-linecap="round"/>
+    <path d="M98 34 A34 34 0 0 1 98 88" fill="none" stroke="#06b6d4" stroke-width="7" stroke-linecap="round" opacity="0.6"/>
       <animateTransform attributeName="transform" type="translate" values="0 8; 0 0; 0 0; 0 8" dur="4s" repeatCount="indefinite" keyTimes="0;0.15;0.85;1" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.2 0.8 0.2 1"/>
     </g>
   </g>

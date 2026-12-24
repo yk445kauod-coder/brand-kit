@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-Lettermark `CD`. A typographic placeholder - this project has no bespoke construction yet, and the mark says so instead of borrowing another project's icon.
+Bespoke construction, drawn for this project only: A window held by a gripper: a desktop app that reaches into the machine.
 
 ## Rules
 

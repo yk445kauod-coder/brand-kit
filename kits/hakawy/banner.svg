@@ -11,8 +11,11 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#f43f5e">HK</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#f43f5e" opacity="0.55"/>
+    <path d="M64 16 V28" stroke="#f43f5e" stroke-width="7" stroke-linecap="round"/>
+    <path d="M44 40 A20 20 0 0 1 84 40" fill="none" stroke="#f43f5e" stroke-width="7"/>
+    <path d="M40 40 H88 L92 96 H36 Z" fill="none" stroke="#f43f5e" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M64 56 L70 70 L86 70 L73 79 L78 94 L64 85 L50 94 L55 79 L42 70 L58 70 Z" fill="#fda4af"/>
+    <path d="M32 104 H96" stroke="#f43f5e" stroke-width="7" stroke-linecap="round"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">hakawy</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#f43f5e">Egyptian folktales, read aloud</text>

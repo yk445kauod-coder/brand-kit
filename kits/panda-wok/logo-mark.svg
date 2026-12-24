@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Panda Wok">
   <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#ef4444">PW</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#ef4444" opacity="0.55"/>
+  <path d="M18 64 A46 38 0 0 0 110 64 Z" fill="none" stroke="#ef4444" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M18 64 H110" stroke="#ef4444" stroke-width="7" stroke-linecap="round"/>
+    <path d="M50 54 C46 44 58 40 54 30 M74 54 C70 44 82 40 78 30" fill="none" stroke="#fca5a5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M78 60 L110 26 M88 62 L114 30" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
 </svg>

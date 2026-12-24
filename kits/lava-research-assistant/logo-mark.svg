@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LAVA">
-  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <circle cx="56" cy="56" r="30" fill="none" stroke="#f97316" stroke-width="9"/>
-    <path d="M79 79 L104 104" stroke="#f97316" stroke-width="11" stroke-linecap="round"/>
-    <path d="M56 36 C66 50 72 56 72 66 A16 16 0 0 1 40 66 C40 58 48 54 52 46 C54 54 58 56 60 58 C62 50 58 44 56 36 Z" fill="#fdba74"/>
-</svg>

@@ -6,7 +6,7 @@
 
 **One system, 47 projects.** A 128 px mark, a 1280x640 banner and a short
 animated preview for every repository on the account - ten bespoke marks,
-thirty-seven honest lettermarks, no shared icons.
+41 bespoke marks, no shared icons and no lettermarks.
 
 </div>
 
@@ -29,38 +29,56 @@ accent colour, glyph and words.
 No shadows, no bevels, no glow, no stock illustration. If a mark needs a
 gradient to read, it is the wrong mark.
 
-## Status: ten bespoke marks, thirty-seven lettermarks
+## Status: 41 bespoke marks, zero lettermarks
 
-The first version of this kit reused twenty-two glyphs across forty-seven
-projects - one icon served six repositories. That is an icon set, not an
-identity, and it was the wrong answer. This version is honest about where each
-mark stands.
-
-**Bespoke constructions** - drawn once, for one project, from what it does:
+The first pass reused twenty-two glyphs across forty-seven projects. The second
+pass replaced them with lettermarks, which is a placeholder wearing a suit. This
+pass draws a construction for every project the kit covers: 41 marks, one idea
+each, no two shapes alike.
 
 | Project | Construction |
 |---|---|
-| gasbase | database cylinder whose front face is a Drive triangle |
-| awesome-readme | page with a folded corner and a check breaking out of the frame |
-| webside | three slabs stacked upward, the top one filled |
-| tracebook | open book whose spine is a rising streak |
-| names-network-manager | key whose bow is a network of three nodes |
-| alertjs | bell carrying an exclamation instead of a dot |
-| smart-board.io | board with one live stroke ending in an agent cursor |
-| lava-research-assistant | flame under a lens |
+| DDS | signage screen broadcasting to a wall of screens |
+| aila-pixel-gui | pixel grid with one cell lifted |
+| alertjs | bell carrying an exclamation |
+| arsto | bulb whose filament is a node |
+| automax-workflow | gear driving a chain of steps |
+| autotronic-builder | two inputs wired into one block |
+| awesome-readme | page with a folded corner and a check breaking out |
+| cortex | the project's own mark, untouched |
+| cortex-mission-control | sun under a crosshair |
+| egytronic-claw-desktop | window held by a gripper |
 | egytronic-pos | basket built from a barcode |
-| skillstopia | three cards fanned into a path, the last one checked |
-| cortex | the existing mark, unchanged, with banner and preview built around it |
-| overload-js | bars that outlive the sample (shipped earlier, kept) |
+| egytronic-pos-cloud | basket with a cloud above it |
+| egytronic-website | storefront under browser chrome |
+| enterprise-os | three floors with an open door |
+| flag-agent | flag whose field is a prompt |
+| hakawy | lantern |
+| kali-desktop-simulator | monitor showing a shell |
+| lava-web-app | browser window with a flame inside |
+| manus-cli-agent | terminal window with a prompt and a spark |
+| mark-framework | spec between brackets, compiled into a block |
+| minhaj | path with three milestones |
+| monarch-docs-engine | crown made of three documents |
+| nextjs-firebase-chat-starter | flame inside a message |
+| open-design | nib inside a frame |
+| orbital-space-lab | body with two orbits and one satellite |
+| panda-wok | wok, steam and chopsticks |
+| pixellab-web | layers with one pixel under the pointer |
+| quotes-app | two quotation blocks, drawn |
+| skillstopia | three cards fanned, the last one checked |
+| the-machine-ai-agent | gear with a node graph inside |
+| virtual-cloud-school | cap on a cloud |
+| webside-templates | templates fanned, the front one folded |
+| whatsapp-daily-report | chat bubble carrying a chart |
+| yai-assistant | bubble with a sparkle |
+| yousef-portfolio | wireframe cube with a pointer |
+| yui-library | three components and the wire between them |
 
-**Lettermarks** - the other thirty-five projects carry their own initials in the
-same tile. A lettermark is a real identity type, but here it is a placeholder:
-the project's `brand/README.md` says so in one sentence, and no two projects
-share one. They exist so that no repository wears another repository's icon
-while it waits for a construction of its own.
-
-Next: replace lettermarks with constructions, in batches, starting with the
-projects that are actually read.
+Each mark is 3-5 primitives on a 128 px tile, one accent, no effects, and it
+has to survive being read at 32 px. Three were redrawn after that check: the
+first webside stacked into a block, the first names bow read as noise, and the
+first wok had its chopsticks crossing the bowl.
 
 ## Where this kit was removed again
 

@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="egytronic website">
   <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#2563eb">EW</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#2563eb" opacity="0.55"/>
+  <rect x="16" y="26" width="96" height="72" rx="8" fill="none" stroke="#2563eb" stroke-width="7"/>
+    <path d="M16 46 H112" stroke="#2563eb" stroke-width="6"/>
+    <circle cx="27" cy="36" r="3.5" fill="#2563eb"/>
+    <path d="M24 60 H104 V72 H24 Z" fill="#93c5fd"/>
+    <path d="M24 72 L32 84 M44 72 L52 84 M64 72 L72 84 M84 72 L92 84" stroke="#93c5fd" stroke-width="6"/>
 </svg>

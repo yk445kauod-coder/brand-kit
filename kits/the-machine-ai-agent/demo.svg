@@ -5,8 +5,12 @@
   </g>
   <g transform="translate(48 112) scale(1.05)">
     <g>
-      <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#94a3b8">TM</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#94a3b8" opacity="0.55"/>
+      <circle cx="64" cy="64" r="34" fill="none" stroke="#94a3b8" stroke-width="7"/>
+    <path d="M64 20 V30 M64 98 V108 M20 64 H30 M98 64 H108 M33 33 L40 40 M88 88 L95 95 M95 33 L88 40 M40 88 L33 95" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="52" cy="56" r="5" fill="#cbd5e1"/>
+    <circle cx="76" cy="60" r="5" fill="#cbd5e1"/>
+    <circle cx="62" cy="80" r="5" fill="#cbd5e1"/>
+    <path d="M52 56 L76 60 L62 80 Z" fill="none" stroke="#cbd5e1" stroke-width="4"/>
       <animateTransform attributeName="transform" type="translate" values="0 8; 0 0; 0 0; 0 8" dur="4s" repeatCount="indefinite" keyTimes="0;0.15;0.85;1" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.2 0.8 0.2 1"/>
     </g>
   </g>

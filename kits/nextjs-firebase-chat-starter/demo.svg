@@ -5,8 +5,8 @@
   </g>
   <g transform="translate(48 112) scale(1.05)">
     <g>
-      <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#fbbf24">CS</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#fbbf24" opacity="0.55"/>
+      <path d="M22 26 H106 V80 H58 L40 98 V80 H22 Z" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M64 38 C72 50 78 56 78 64 A14 14 0 0 1 50 64 C50 58 56 54 58 48 C60 54 64 56 66 58 C68 50 66 44 64 38 Z" fill="#fde68a"/>
       <animateTransform attributeName="transform" type="translate" values="0 8; 0 0; 0 0; 0 8" dur="4s" repeatCount="indefinite" keyTimes="0;0.15;0.85;1" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.2 0.8 0.2 1"/>
     </g>
   </g>

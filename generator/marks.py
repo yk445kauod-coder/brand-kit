@@ -126,3 +126,9 @@ IDEA = {
     'skillstopia': 'Three cards fanned into a path, the last one checked: progress you can see.',
     'cortex': 'The existing Cortex mark, unchanged. The banner and preview were built around it.',
 }
+
+
+from marks2 import IDEAS as _MORE_IDEAS, MORE as _MORE_MARKS
+
+BESPOKE.update(_MORE_MARKS)
+IDEA.update(_MORE_IDEAS)

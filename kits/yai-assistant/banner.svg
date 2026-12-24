@@ -11,8 +11,8 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#8b5cf6">YA</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#8b5cf6" opacity="0.55"/>
+    <path d="M22 28 H106 V82 H58 L40 100 V82 H22 Z" fill="none" stroke="#8b5cf6" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M64 40 L70 54 L84 60 L70 66 L64 80 L58 66 L44 60 L58 54 Z" fill="#c4b5fd"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="85" font-weight="700" letter-spacing="-2" fill="#f8fafc">yai assistant</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#8b5cf6">an assistant with memory</text>

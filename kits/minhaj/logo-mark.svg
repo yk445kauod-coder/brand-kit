@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="minhaj">
   <rect width="128" height="128" rx="26" fill="#0b0f14"/>
-  <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#84cc16">MH</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#84cc16" opacity="0.55"/>
+  <path d="M22 96 C42 96 42 64 64 64 C86 64 86 32 106 32" fill="none" stroke="#84cc16" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 12"/>
+    <circle cx="22" cy="96" r="9" fill="#bef264"/>
+    <circle cx="64" cy="64" r="9" fill="#bef264"/>
+    <circle cx="106" cy="32" r="9" fill="#84cc16"/>
 </svg>

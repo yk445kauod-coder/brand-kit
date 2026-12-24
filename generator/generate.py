@@ -9,6 +9,10 @@ import json, os, sys
 from glyphs import GLYPHS
 from marks import BESPOKE, IDEA, INITIALS
 
+# These projects keep their own logo; the kit was reverted in their repos.
+EXCLUDED = {'gasbase', 'webside', 'tracebook', 'names-network-manager', 'smart-board.io',
+            'htmly', 'lava-research-assistant', 'wowdgits', 'egytronic-platform', 'overload-js', 'smartboard-production-ready'}
+
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'out'
 DATA = sys.argv[2] if len(sys.argv) > 2 else 'projects.json'
 
@@ -150,6 +154,8 @@ def main():
     with open(DATA) as handle:
         projects = json.load(handle)
     for p in projects:
+        if p['repo'] in EXCLUDED:
+            continue
         folder = os.path.join(OUT, p['repo'])
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, 'logo-mark.svg'), 'w') as handle:

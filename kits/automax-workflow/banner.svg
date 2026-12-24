@@ -11,8 +11,10 @@
     <path d="M320 0 V640 M640 0 V640 M960 0 V640"/>
   </g>
   <g transform="translate(88 128) scale(2.5)">
-    <text x="64" y="80" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#0ea5e9">AW</text>
-    <rect x="34" y="92" width="60" height="5" rx="2.5" fill="#0ea5e9" opacity="0.55"/>
+    <circle cx="42" cy="48" r="20" fill="none" stroke="#0ea5e9" stroke-width="7"/>
+    <path d="M42 20 V28 M42 68 V76 M14 48 H22 M62 48 H70 M22 28 L28 34 M56 62 L62 68 M62 28 L56 34 M28 62 L22 68" stroke="#0ea5e9" stroke-width="6" stroke-linecap="round"/>
+    <path d="M72 76 H92 V96 H72 Z" fill="none" stroke="#7dd3fc" stroke-width="6"/>
+    <path d="M92 86 H106" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
   </g>
   <text x="432" y="300" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="#f8fafc">Autmax Flow</text>
   <text x="436" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" fill="#0ea5e9">a workflow system for Autmax</text>
